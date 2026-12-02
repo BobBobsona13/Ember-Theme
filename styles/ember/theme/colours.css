@@ -1,0 +1,1167 @@
+/*
+--------------------------------------------------------------
+Colours and backgrounds for common.css
+-------------------------------------------------------------- */
+
+html, body {
+	color: #898b8f;
+	background-color: #151516;
+}
+
+h1 {
+	color: #0f0f0f;
+}
+
+h2 {
+	color: #b8babc;
+}
+
+h3 {
+	border-bottom-color: #3a3a3a;
+	color: #fa4242;
+}
+
+hr {
+	border-color: #0f0f0f;
+	border-top-color: #3a3a3a;
+}
+
+/*
+--------------------------------------------------------------
+Colours and backgrounds for links.css
+-------------------------------------------------------------- */
+
+a { color: #fa4242; }
+a:hover { color: #ed1f52; }
+
+/* Links on gradient backgrounds */
+.forumbg .header a, .forabg .header a, th a {
+	color: #0f0f0f;
+}
+
+.forumbg .header a:hover, .forabg .header a:hover, th a:hover {
+	color: #003968;
+}
+
+/* Notification mark read link */
+.dropdown-extended a.mark_read {
+	background-color: #0f0f0f;
+}
+
+/* Post body links */
+.postlink {
+	border-bottom-color: #6f2a2a;
+	color: #6f2a2a;
+}
+
+.postlink:visited {
+	border-bottom-color: #6f2a2a;
+	color: #6f2a2a;
+}
+
+.postlink:hover {
+	background-color: #0c2841;
+	color: #fa4242;
+}
+
+.signature a, .signature a:hover {
+	background-color: transparent;
+}
+
+/* Back to top of page */
+.top i {
+	color: #656565;
+}
+
+/* Arrow links  */
+.arrow-left:hover, .arrow-right:hover {
+	color: #6f2a2a;
+}
+
+/* Round cornered boxes and backgrounds
+---------------------------------------- */
+.wrap {
+	background-color: #0f0f0f;
+	border-color: #212122;
+}
+
+.headerbar {
+	color: #0f0f0f;
+}
+
+.headerbar, .forumbg {
+	background-color: #fa4242;
+	background-image: -webkit-linear-gradient(top, #6f2a2a 0%, #fa4242 2px, #fa4242 92px, #fa4242 100%);
+	background-image: linear-gradient(to bottom, #6f2a2a 0%,#fa4242 2px,#fa4242 92px,#fa4242 100%);
+	background-repeat: repeat-x;
+}
+
+.forabg {
+	background-color: #fa4242;
+	background-image: -webkit-linear-gradient(top, #6f2a2a 0%, #fa4242 2px, #fa4242 92px, #fa4242 100%);
+	background-image: linear-gradient(to bottom, #6f2a2a 0%,#fa4242 2px,#fa4242 92px,#fa4242 100%);
+	background-repeat: repeat-x;
+}
+
+.navbar {
+	background-color: #2b2e30;
+}
+
+.panel {
+	background-color: #1c1d1d;
+	color: #b8babc;
+}
+
+.post:target .content {
+	color: #e5e5e5;
+}
+
+.post h3 a.first-unread,
+.post:target h3 a {
+	color: #e5e5e5;
+}
+
+.bg1 {
+	background-color: #191b1c;
+}
+
+table.zebra-list tr:nth-child(odd) td, ul.zebra-list li:nth-child(odd) {
+	background-color: #191b1c;
+}
+
+.bg2 {
+	background-color: #202223;
+}
+
+table.zebra-list tr:nth-child(even) td, ul.zebra-list li:nth-child(even) {
+	background-color: #202223;
+}
+
+.bg3 {
+	background-color: #2b2e30;
+}
+
+.ucprowbg {
+	background-color: #2a2a2b;
+}
+
+.fieldsbg {
+	background-color: #222222;
+}
+
+.site_logo {
+	background-image: url("./images/site_logo.svg");
+}
+
+/* Horizontal lists
+----------------------------------------*/
+
+ul.navlinks {
+	border-top-color: #0f0f0f;
+}
+
+/* Table styles
+----------------------------------------*/
+table.table1 thead th {
+	color: #0f0f0f;
+}
+
+table.table1 tbody tr {
+	border-color: #3d3e3f;
+}
+
+table.table1 tbody tr:hover, table.table1 tbody tr.hover {
+	background-color: #0c2542;
+	color: #e5e5e5;
+}
+
+table.table1 td {
+	color: #898b8f;
+}
+
+table.table1 tbody td {
+	border-top-color: #141414;
+}
+
+table.table1 tbody th {
+	border-bottom-color: #e5e5e5;
+	color: #bbbbbb;
+	background-color: #0f0f0f;
+}
+
+table.info tbody th {
+	color: #e5e5e5;
+}
+
+/* Misc layout styles
+---------------------------------------- */
+dl.details dt {
+	color: #e5e5e5;
+}
+
+dl.details dd {
+	color: #898b8f;
+}
+
+.sep {
+	color: #fa4242;
+}
+
+/* Icon styles
+---------------------------------------- */
+.icon.icon-blue, a:hover .icon.icon-blue {
+	color: #fa4242;
+}
+
+.icon.icon-green, a:hover .icon.icon-green {
+	color: #52e152;
+}
+
+.icon.icon-red, a:hover .icon.icon-red {
+	color: #d2375d;
+}
+
+.icon.icon-orange, a:hover .icon.icon-orange {
+	color: #f56200;
+}
+
+.icon.icon-bluegray, a:hover .icon.icon-bluegray {
+	color: #898b8f;
+}
+
+.icon.icon-gray, a:hover .icon.icon-gray {
+	color: #828282;
+}
+
+.icon.icon-lightgray, a:hover .icon.icon-lightgray {
+	color: #656565;
+}
+
+.icon.icon-black, a:hover .icon.icon-black {
+	color: #bbbbbb;
+}
+
+.alert_close .icon:before {
+	background-color: #0f0f0f;
+}
+
+/* Jumpbox */
+.jumpbox .dropdown li {
+	border-top-color: #3a3a3a;
+}
+
+.jumpbox-cat-link {
+	background-color: #fa4242;
+	border-top-color: #fa4242;
+	color: #0f0f0f;
+}
+
+.jumpbox-cat-link:hover {
+	background-color: #fa4242;
+	border-top-color: #fa4242;
+	color: #0f0f0f;
+}
+
+.jumpbox-forum-link {
+	background-color: #202223;
+}
+
+.jumpbox-forum-link:hover {
+	background-color: #413e0c;
+}
+
+.jumpbox .dropdown .pointer-inner {
+	border-color: #202223 transparent;
+}
+
+.jumpbox-sub-link {
+	background-color: #202223;
+}
+
+.jumpbox-sub-link:hover {
+	background-color: #00152a;
+}
+
+/* Miscellaneous styles
+---------------------------------------- */
+
+.copyright {
+	color: #9e9e9e;
+}
+
+.error {
+	color: #d2375d;
+}
+
+.reported {
+	background-color: #1c191a;
+}
+
+li.reported:hover {
+	background-color: #2b2728 !important;
+}
+.sticky, .announce {
+	/* you can add a background for stickies and announcements*/
+}
+
+div.rules {
+	background-color: #2b2728;
+	color: #d2375d;
+}
+
+p.post-notice {
+	background-color: #2b2728;
+	background-image: none;
+}
+
+/*
+--------------------------------------------------------------
+Colours and backgrounds for content.css
+-------------------------------------------------------------- */
+
+ul.forums {
+	background-color: #18191a; /* Old browsers */ /* FF3.6+ */
+	background-image: -webkit-linear-gradient(top, #292b2d 0%, #18191a 100%);
+	background-image: linear-gradient(to bottom, #292b2d 0%,#18191a 100%); /* W3C */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#292b2d', endColorstr='#18191a',GradientType=0 ); /* IE6-9 */
+}
+
+ul.topiclist li {
+	color: #919396;
+}
+
+ul.topiclist dd {
+	border-left-color: #0f0f0f;
+}
+
+.rtl ul.topiclist dd {
+	border-right-color: #0f0f0f;
+	border-left-color: transparent;
+}
+
+li.row {
+	border-top-color: #0f0f0f;
+	border-bottom-color: #fa4242;
+}
+
+li.row strong {
+	color: #e5e5e5;
+}
+
+li.row:hover {
+	background-color: #413e0c;
+}
+
+li.row:hover dd {
+	border-left-color: #3a3a3a;
+}
+
+.rtl li.row:hover dd {
+	border-right-color: #3a3a3a;
+	border-left-color: transparent;
+}
+
+li.header dt, li.header dd {
+	color: #0f0f0f;
+}
+
+/* Post body styles
+----------------------------------------*/
+.postbody {
+	color: #bbbbbb;
+}
+
+/* Content container styles
+----------------------------------------*/
+.content {
+	color: #bbbbbb;
+}
+
+.content h2, .panel h2 {
+	color: #fa4242;
+	border-bottom-color: #3a3a3a;
+}
+
+dl.faq dt {
+	color: #bbbbbb;
+}
+
+.posthilit {
+	background-color: #500f1f;
+	color: #d2375d;
+}
+
+.announce, .unreadpost {
+	/* Highlight the announcements & unread posts box */
+}
+
+/* Post signature */
+.signature {
+	border-top-color: #3a3a3a;
+}
+
+/* Post noticies */
+.notice {
+	border-top-color: #3a3a3a;
+}
+
+/* BB Code styles
+----------------------------------------*/
+/* Quote block */
+blockquote {
+	background-color: #272725;
+	border-color:#343432;
+}
+
+blockquote blockquote {
+	/* Nested quotes */
+	background-color: #282824;
+}
+
+blockquote blockquote blockquote {
+	/* Nested quotes */
+	background-color: #272725;
+}
+
+/* Code block */
+.codebox {
+	background-color: #0f0f0f;
+	border-color: #353737;
+}
+
+.codebox p {
+	border-bottom-color: #3a3a3a;
+}
+
+.codebox code {
+	color: #929e97;
+}
+
+/* Attachments
+----------------------------------------*/
+.attachbox {
+	background-color: #0f0f0f;
+	border-color: #353737;
+}
+
+.pm-message .attachbox {
+	background-color: #1a1a1a;
+}
+
+.attachbox dd {
+	border-top-color: #353737;
+}
+
+.attachbox p {
+	color: #909090;
+}
+
+.attachbox p.stats {
+	color: #909090;
+}
+
+.attach-image img {
+	border-color: #656565;
+}
+
+/* Inline image thumbnails */
+
+dl.file dd {
+	color: #909090;
+}
+
+dl.thumbnail img {
+	border-color: #909090;
+	background-color: #0f0f0f;
+}
+
+dl.thumbnail dd {
+	color: #909090;
+}
+
+dl.thumbnail dt a:hover {
+	background-color: #1e1e1e;
+}
+
+dl.thumbnail dt a:hover img {
+	border-color: #6f2a2a;
+}
+
+/* Post poll styles
+----------------------------------------*/
+
+fieldset.polls dl {
+	border-top-color: #2a2a2b;
+	color: #909090;
+}
+
+fieldset.polls dl.voted {
+	color: #e5e5e5;
+}
+
+fieldset.polls dd div {
+	color: #0f0f0f;
+}
+
+.rtl .pollbar1, .rtl .pollbar2, .rtl .pollbar3, .rtl .pollbar4, .rtl .pollbar5 {
+	border-right-color: transparent;
+}
+
+.pollbar1 {
+	background-color: #d9466c;
+	border-bottom-color: #e4738d;
+	border-right-color: #e4738d;
+}
+
+.rtl .pollbar1 {
+	border-left-color: #e4738d;
+}
+
+.pollbar2 {
+	background-color: #df3363;
+	border-bottom-color: #df5f7f;
+	border-right-color: #df5f7f;
+}
+
+.rtl .pollbar2 {
+	border-left-color: #df5f7f;
+}
+
+.pollbar3 {
+	background-color: #e42259;
+	border-bottom-color: #d9466c;
+	border-right-color: #d9466c;
+}
+
+.rtl .pollbar3 {
+	border-left-color: #d9466c;
+}
+
+.pollbar4 {
+	background-color: #e31653;
+	border-bottom-color: #df3363;
+	border-right-color: #df3363;
+}
+
+.rtl .pollbar4 {
+	border-left-color: #df3363;
+}
+
+.pollbar5 {
+	background-color: #e6074a;
+	border-bottom-color: #e42259;
+	border-right-color: #e42259;
+}
+
+.rtl .pollbar5 {
+	border-left-color: #e42259;
+}
+
+/* Poster profile block
+----------------------------------------*/
+.postprofile {
+	color: #909090;
+	border-color: #0f0f0f;
+}
+
+.pm .postprofile {
+	border-color: #2c2c2c;
+}
+
+.postprofile strong {
+	color: #e5e5e5;
+}
+
+.online {
+	background-image: url("./en/icon_user_online.gif");
+}
+
+dd.profile-warnings {
+	color: #d2375d;
+}
+
+/*
+--------------------------------------------------------------
+Colours and backgrounds for buttons.css
+-------------------------------------------------------------- */
+.button {
+	border-color: #424241;
+	background-color: #222222; /* Old browsers */ /* FF3.6+ */
+	background-image: -webkit-linear-gradient(top, #0f0f0f 0%, #222222 100%);
+	background-image: linear-gradient(to bottom, #0f0f0f 0%,#222222 100%); /* W3C */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#0f0f0f', endColorstr='#222222',GradientType=0 ); /* IE6-9 */
+	box-shadow: 0 0 0 1px #0f0f0f inset;
+	-webkit-box-shadow: 0 0 0 1px #0f0f0f inset;
+	color: #ed1f52;
+}
+
+.button:hover,
+.button:focus {
+	border-color: #fa4242;
+	background-color: #0f0f0f; /* Old browsers */ /* FF3.6+ */
+	background-image: -webkit-linear-gradient(top, #222222 0%, #0f0f0f 100%);
+	background-image: linear-gradient(to bottom, #222222 0%,#0f0f0f 100%); /* W3C */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#222222', endColorstr='#0f0f0f',GradientType=0 ); /* IE6-9 */
+	text-shadow: 1px 1px 0 #0f0f0f, -1px -1px 0 #0f0f0f, -1px -1px 0 rgba(210, 55, 93, 0.2);
+}
+
+.button .icon,
+.button-secondary {
+	color: #6d6d6d;
+}
+
+.button-secondary:focus,
+.button-secondary:hover,
+.button:focus .icon,
+.button:hover .icon {
+	color: #fa4242;
+}
+
+.button-search:hover,
+.button-search-end:hover {
+	border-color: #424241;
+}
+
+.caret	{ border-color: #2e2e2e; }
+.caret	{ border-color: #424241; }
+
+.contact-icons a	{ border-color: #2d2d2d; }
+.contact-icons a:hover	{ background-color: #161718; }
+
+/* Pagination
+---------------------------------------- */
+
+.pagination li a {
+	background: #1e1e1f;
+	filter: none;
+	border-color: #48494a;
+	box-shadow: none;
+	-webkit-box-shadow: none;
+	color: #818487;
+}
+
+.pagination li.ellipsis span {
+	background: transparent;
+	color: #e5e5e5;
+}
+
+.pagination li.active span {
+	background: #6f2a2a;
+	border-color: #6f2a2a;
+	color: #0f0f0f;
+}
+
+.pagination li a:hover, .pagination li a:hover .icon, .pagination .dropdown-visible a.dropdown-trigger, .nojs .pagination .dropdown-container:hover a.dropdown-trigger {
+	background: #6f2a2a;
+	border-color: #6f2a2a;
+	filter: none;
+	color: #0f0f0f;
+	text-shadow: none;
+}
+
+/* Search box
+--------------------------------------------- */
+
+.search-box .inputbox,
+.search-box .inputbox:hover,
+.search-box .inputbox:focus {
+	border-color: #424241;
+}
+
+.search-header {
+	box-shadow: 0 0 10px #fa4242;
+}
+
+.search-results li:hover,
+.search-results li.active {
+	background-color: #0c2542;
+}
+
+/* Icon images
+---------------------------------------- */
+
+.contact-icon						{ background-image: url("./images/icons_contact.png"); }
+
+/* Profile & navigation icons */
+.pm-icon						{ background-position: 0 0; }
+.email-icon						{ background-position: -21px 0; }
+.jabber-icon						{ background-position: -80px 0; }
+.phpbb_icq-icon						{ background-position: -61px 0 ; }
+.phpbb_wlm-icon						{ background-position: -182px 0; }
+.phpbb_aol-icon						{ background-position: -244px 0; }
+.phpbb_website-icon					{ background-position: -40px 0; }
+.phpbb_youtube-icon					{ background-position: -98px 0; }
+.phpbb_facebook-icon					{ background-position: -119px 0; }
+.phpbb_skype-icon					{ background-position: -161px 0; }
+.phpbb_twitter-icon					{ background-position: -202px 0; }
+.phpbb_yahoo-icon					{ background-position: -224px 0; }
+
+/* Forum icons & Topic icons */
+.global_read						{ background-image: url("./images/announce_read.gif"); }
+.global_read_mine					{ background-image: url("./images/announce_read_mine.gif"); }
+.global_read_locked					{ background-image: url("./images/announce_read_locked.gif"); }
+.global_read_locked_mine				{ background-image: url("./images/announce_read_locked_mine.gif"); }
+.global_unread						{ background-image: url("./images/announce_unread.gif"); }
+.global_unread_mine					{ background-image: url("./images/announce_unread_mine.gif"); }
+.global_unread_locked					{ background-image: url("./images/announce_unread_locked.gif"); }
+.global_unread_locked_mine				{ background-image: url("./images/announce_unread_locked_mine.gif"); }
+
+.announce_read						{ background-image: url("./images/announce_read.gif"); }
+.announce_read_mine					{ background-image: url("./images/announce_read_mine.gif"); }
+.announce_read_locked					{ background-image: url("./images/announce_read_locked.gif"); }
+.announce_read_locked_mine				{ background-image: url("./images/announce_read_locked_mine.gif"); }
+.announce_unread					{ background-image: url("./images/announce_unread.gif"); }
+.announce_unread_mine					{ background-image: url("./images/announce_unread_mine.gif"); }
+.announce_unread_locked					{ background-image: url("./images/announce_unread_locked.gif"); }
+.announce_unread_locked_mine				{ background-image: url("./images/announce_unread_locked_mine.gif"); }
+
+.forum_link						{ background-image: url("./images/forum_link.gif"); }
+.forum_read						{ background-image: url("./images/forum_read.gif"); }
+.forum_read_locked					{ background-image: url("./images/forum_read_locked.gif"); }
+.forum_read_subforum					{ background-image: url("./images/forum_read_subforum.gif"); }
+.forum_unread						{ background-image: url("./images/forum_unread.gif"); }
+.forum_unread_locked					{ background-image: url("./images/forum_unread_locked.gif"); }
+.forum_unread_subforum					{ background-image: url("./images/forum_unread_subforum.gif"); }
+
+.sticky_read						{ background-image: url("./images/sticky_read.gif"); }
+.sticky_read_mine					{ background-image: url("./images/sticky_read_mine.gif"); }
+.sticky_read_locked					{ background-image: url("./images/sticky_read_locked.gif"); }
+.sticky_read_locked_mine				{ background-image: url("./images/sticky_read_locked_mine.gif"); }
+.sticky_unread						{ background-image: url("./images/sticky_unread.gif"); }
+.sticky_unread_mine					{ background-image: url("./images/sticky_unread_mine.gif"); }
+.sticky_unread_locked					{ background-image: url("./images/sticky_unread_locked.gif"); }
+.sticky_unread_locked_mine				{ background-image: url("./images/sticky_unread_locked_mine.gif"); }
+
+.topic_moved						{ background-image: url("./images/topic_moved.gif"); }
+.pm_read,
+.topic_read						{ background-image: url("./images/topic_read.gif"); }
+.topic_read_mine					{ background-image: url("./images/topic_read_mine.gif"); }
+.topic_read_hot						{ background-image: url("./images/topic_read_hot.gif"); }
+.topic_read_hot_mine					{ background-image: url("./images/topic_read_hot_mine.gif"); }
+.topic_read_locked					{ background-image: url("./images/topic_read_locked.gif"); }
+.topic_read_locked_mine					{ background-image: url("./images/topic_read_locked_mine.gif"); }
+.pm_unread,
+.topic_unread						{ background-image: url("./images/topic_unread.gif"); }
+.topic_unread_mine					{ background-image: url("./images/topic_unread_mine.gif"); }
+.topic_unread_hot					{ background-image: url("./images/topic_unread_hot.gif"); }
+.topic_unread_hot_mine					{ background-image: url("./images/topic_unread_hot_mine.gif"); }
+.topic_unread_locked					{ background-image: url("./images/topic_unread_locked.gif"); }
+.topic_unread_locked_mine				{ background-image: url("./images/topic_unread_locked_mine.gif"); }
+
+
+/*
+--------------------------------------------------------------
+Colours and backgrounds for cp.css
+-------------------------------------------------------------- */
+
+/* Main CP box
+----------------------------------------*/
+
+.panel-container h3, .panel-container hr, .cp-menu hr {
+	border-color: #4f5152;
+}
+
+.panel-container .panel li.row {
+	border-bottom-color: #434446;
+	border-top-color: #141414;
+}
+
+ul.cplist {
+	border-top-color: #434446;
+}
+
+.panel-container .panel li.header dd, .panel-container .panel li.header dt {
+	color: #e5e5e5;
+}
+
+.panel-container table.table1 thead th {
+	color: #bbbbbb;
+	border-bottom-color: #bbbbbb;
+}
+
+.cp-main .pm-message {
+	border-color: #2a2b2b;
+	background-color: #0f0f0f;
+}
+
+/* CP tabbed menu
+----------------------------------------*/
+.tabs .tab > a {
+	background: #6f2a2a;
+	color: #898b8f;
+}
+
+.tabs .tab > a:hover {
+	background: #072138;
+	color: #ed1f52;
+}
+
+.tabs .activetab > a,
+.tabs .activetab > a:hover {
+	background-color: #2b2e30; /* Old browsers */ /* FF3.6+ */
+	background-image: -webkit-linear-gradient(top, #001e37 0%, #2b2e30 100%);
+	background-image: linear-gradient(to bottom, #001e37 0%,#2b2e30 100%); /* W3C */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#001e37', endColorstr='#2b2e30',GradientType=0 ); /* IE6-9 */
+	border-color: #2b2e30;
+	box-shadow: 0 1px 1px #00162a inset;
+	color: #bbbbbb;
+}
+
+.tabs .activetab > a:hover {
+	color: #e5e5e5;
+}
+
+/* Mini tabbed menu used in MCP
+----------------------------------------*/
+.minitabs .tab > a {
+	background-color: #202223;
+}
+
+.minitabs .activetab > a,
+.minitabs .activetab > a:hover {
+	background-color: #141414;
+	color: #bbbbbb;
+}
+
+/* Responsive tabs
+----------------------------------------*/
+.responsive-tab .responsive-tab-link:before {
+	border-color: #898b8f;
+}
+
+.responsive-tab .responsive-tab-link:hover:before {
+	border-color: #ed1f52;
+}
+
+/* UCP navigation menu
+----------------------------------------*/
+
+/* Link styles for the sub-section links */
+.navigation a {
+	color: #bbbbbb;
+	background: #2b2e30; /* Old browsers */ /* FF3.6+ */
+	background: -webkit-linear-gradient(left, #404244 50%, #2b2e30 100%);
+	background: linear-gradient(to right, #404244 50%,#2b2e30 100%); /* W3C */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#404244', endColorstr='#2b2e30',GradientType=1 ); /* IE6-9 */
+}
+
+.rtl .navigation a {
+	background: #404244; /* Old browsers */ /* FF3.6+ */
+	background: -webkit-linear-gradient(left, #2b2e30 50%, #404244 100%);
+	background: linear-gradient(to right, #2b2e30 50%,#404244 100%); /* W3C */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#2b2e30', endColorstr='#404244',GradientType=1 ); /* IE6-9 */
+}
+
+.navigation a:hover {
+	background: #494b4d;
+	color: #d2375d;
+	filter: progid:DXImageTransform.Microsoft.gradient(enabled = false);
+}
+
+.navigation .active-subsection a {
+	background: #141414;
+	color: #ed1f52;
+	filter: progid:DXImageTransform.Microsoft.gradient(enabled = false);
+}
+
+.navigation .active-subsection a:hover {
+	color: #ed1f52;
+}
+
+@media only screen and (max-width: 900px), only screen and (max-device-width: 900px)
+{
+	#navigation a, .rtl #navigation a {
+		background: #424446;
+	}
+}
+
+/* Preferences pane layout
+----------------------------------------*/
+.panel-container h2 {
+	color: #bbbbbb;
+}
+
+.panel-container .panel {
+	background-color: #141414;
+}
+
+.cp-main .pm {
+	background-color: #0f0f0f;
+}
+
+/* Friends list */
+.cp-mini {
+	background-color: #18191a;
+}
+
+dl.mini dt {
+	color: #9c9ea1;
+}
+
+/* PM Styles
+----------------------------------------*/
+/* PM Message history */
+.current {
+	color: #e5e5e5 !important;
+}
+
+/* PM marking colours */
+.pmlist li.pm_message_reported_colour, .pm_message_reported_colour {
+	border-left-color: #d2375d;
+	border-right-color: #d2375d;
+}
+
+.pmlist li.pm_marked_colour, .pm_marked_colour {
+	border-color: #f56200;
+}
+
+.pmlist li.pm_replied_colour, .pm_replied_colour {
+	border-color: #4b4d4f;
+}
+
+.pmlist li.pm_friend_colour, .pm_friend_colour {
+	border-color: #6f2a2a;
+}
+
+.pmlist li.pm_foe_colour, .pm_foe_colour {
+	border-color: #e5e5e5;
+}
+
+/* Avatar gallery */
+.gallery label {
+	background: #0f0f0f;
+	border-color: #3a3a3a;
+}
+
+.gallery label:hover {
+	background-color: #1e1e1e;
+}
+
+/*
+--------------------------------------------------------------
+Colours and backgrounds for forms.css
+-------------------------------------------------------------- */
+
+/* General form styles
+----------------------------------------*/
+select {
+	border-color: #909090;
+	background-color: #141414;
+	color: #e5e5e5;
+}
+
+label {
+	color: #9c9ea1;
+}
+
+option.disabled-option {
+	color: graytext;
+}
+
+/* Definition list layout for forms
+---------------------------------------- */
+dd label {
+	color: #bbbbbb;
+}
+
+fieldset.fields1 {
+	background-color: transparent;
+}
+
+/* Hover effects */
+fieldset dl:hover dt label {
+	color: #e5e5e5;
+}
+
+fieldset.fields2 dl:hover dt label {
+	color: inherit;
+}
+
+/* Quick-login on index page */
+fieldset.quick-login input.inputbox {
+	background-color: #1a1a1a;
+}
+
+/* Posting page styles
+----------------------------------------*/
+
+.message-box textarea {
+	color: #bbbbbb;
+}
+
+.message-box textarea.drag-n-drop {
+	outline-color: rgba(144, 144, 144, 0.5);
+}
+
+.message-box textarea.drag-n-drop-highlight {
+	outline-color: rgba(250, 66, 66, 0.5);
+}
+
+/* Input field styles
+---------------------------------------- */
+.inputbox {
+	background-color: #0f0f0f;
+	border-color: #48494a;
+	color: #bbbbbb;
+}
+
+.inputbox:-moz-placeholder {
+	color: #bbbbbb;
+}
+
+.inputbox::-webkit-input-placeholder {
+	color: #bbbbbb;
+}
+
+.inputbox:hover {
+	border-color: #fa4242;
+}
+
+.inputbox:focus {
+	border-color: #fa4242;
+}
+
+.inputbox:focus:-moz-placeholder {
+	color: transparent;
+}
+
+.inputbox:focus::-webkit-input-placeholder {
+	color: transparent;
+}
+
+
+/* Form button styles
+---------------------------------------- */
+
+a.button1, input.button1, input.button3, a.button2, input.button2 {
+	color: #e5e5e5;
+	background-color: #1d1d1d; /* Old browsers */ /* FF3.6+ */
+	background-image: -webkit-linear-gradient(top, #353535 0%, #1d1d1d 100%);
+	background-image: linear-gradient(to bottom, #353535 0%,#1d1d1d 100%); /* W3C */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#353535', endColorstr='#1d1d1d',GradientType=0 ); /* IE6-9 */
+}
+
+a.button1, input.button1 {
+	border-color: #909090;
+}
+
+input.button3 {
+	background-image: none;
+}
+
+/* Alternative button */
+a.button2, input.button2, input.button3 {
+	border-color: #909090;
+}
+
+/* <a> button in the style of the form buttons */
+a.button1, a.button2 {
+	color: #e5e5e5;
+}
+
+/* Hover states */
+a.button1:hover, input.button1:hover, a.button2:hover, input.button2:hover, input.button3:hover {
+	border-color: #ed1f52;
+	color: #ed1f52;
+	background-color: #353535; /* Old browsers */ /* FF3.6+ */
+	background-image: -webkit-linear-gradient(top, #1d1d1d 0%, #353535 100%);
+	background-image: linear-gradient(to bottom, #1d1d1d 0%,#353535 100%); /* W3C */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#1d1d1d', endColorstr='#353535',GradientType=0 ); /* IE6-9 */
+}
+
+/* Focus states */
+input.button1:focus, input.button2:focus, input.button3:focus {
+	border-color: #fa4242;
+	color: #fa4242;
+}
+
+input.disabled {
+	color: #909090;
+}
+
+/* jQuery popups
+---------------------------------------- */
+.phpbb_alert {
+	background-color: #0f0f0f;
+	border-color: #656565;
+}
+.darken {
+	background-color: #e5e5e5;
+}
+
+.loading_indicator {
+	background-color: #e5e5e5;
+	background-image: url("./images/loading.gif");
+}
+
+.dropdown-extended ul li {
+	border-top-color: #4a4a4a;
+}
+
+.dropdown-extended ul li:hover {
+	background-color: #0c2542;
+	color: #e5e5e5;
+}
+
+.dropdown-extended .header, .dropdown-extended .footer {
+	border-color: #4a4a4a;
+	color: #e5e5e5;
+}
+
+.dropdown-extended .footer {
+	border-top-style: solid;
+	border-top-width: 1px;
+}
+
+.dropdown-extended .header {
+	background-color: #00152a; /* Old browsers */ /* FF3.6+ */
+	background-image: -webkit-linear-gradient(top, #00152a 0%, #2b2e30 100%);
+	background-image: linear-gradient(to bottom, #00152a 0%,#2b2e30 100%); /* W3C */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#00152a', endColorstr='#2b2e30',GradientType=0 ); /* IE6-9 */
+}
+
+.dropdown .pointer {
+	border-color: #4a4a4a transparent;
+}
+
+.dropdown .pointer-inner {
+	border-color: #0f0f0f transparent;
+}
+
+.dropdown-extended .pointer-inner {
+	border-color: #00152a transparent;
+}
+
+.dropdown .dropdown-contents {
+	background: #0f0f0f;
+	border-color: #4a4a4a;
+	box-shadow: 1px 3px 5px rgba(229, 229, 229, 0.2);
+}
+
+.dropdown-up .dropdown-contents {
+	box-shadow: 1px 0 5px rgba(229, 229, 229, 0.2);
+}
+
+.dropdown li, .dropdown li li {
+	border-color: #2d2d2d;
+}
+
+.dropdown li.separator {
+	border-color: #2d2d2d;
+}
+
+/* Notifications
+---------------------------------------- */
+
+.notification_list p.notification-time {
+	color: #919396;
+}
+
+li.notification-reported strong, li.notification-disapproved strong {
+	color: #ed1f52;
+}
+
+.badge {
+	background-color: #ed1f52;
+	color: #0f0f0f;
+}

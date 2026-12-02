@@ -1,0 +1,140 @@
+<div class="navbar" role="navigation">
+	<div class="inner">
+	<!--
+		Dropdown navigation: behaviour and motion modelled on the HextaUI "Navigation menu"
+		(Author: Preet Suthar, MIT License, via Dotmira catalog), re-written in plain CSS and JS.
+	-->
+	<nav class="em-nav" aria-label="Main">
+
+	<ul id="em-nav" class="em-menu">
+
+		<!-- EVENT overall_header_navigation_prepend -->
+
+		<!-- IF S_DISPLAY_SEARCH -->
+		<li class="em-item" id="quick-links">
+			<button type="button" class="em-trigger" aria-haspopup="true" aria-expanded="false">
+				<span>{L_QUICK_LINKS}</span><i class="em-chev" aria-hidden="true"></i>
+			</button>
+			<div class="em-pop" role="menu">
+				<ul class="em-links">
+					<!-- EVENT navbar_header_quick_links_before -->
+					<!-- IF S_USER_LOGGED_IN -->
+					<li><a class="em-link" href="{U_SEARCH_NEW}" role="menuitem"><span class="em-ico"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z" /></svg></span><span class="em-txt"><b>{L_SEARCH_NEW}</b><small>Everything since your last visit</small></span></a></li>
+					<!-- ENDIF -->
+					<!-- IF S_LOAD_UNREADS -->
+					<li><a class="em-link" href="{U_SEARCH_UNREAD}" role="menuitem"><span class="em-ico"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></svg></span><span class="em-txt"><b>{L_SEARCH_UNREAD}</b><small>Topics you have not read yet</small></span></a></li>
+					<!-- ENDIF -->
+					<!-- IF S_REGISTERED_USER -->
+					<li><a class="em-link" href="{U_SEARCH_SELF}" role="menuitem"><span class="em-ico"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg></span><span class="em-txt"><b>{L_SEARCH_SELF}</b><small>Everything you have written</small></span></a></li>
+					<!-- ENDIF -->
+					<li><a class="em-link" href="{U_SEARCH_ACTIVE_TOPICS}" role="menuitem"><span class="em-ico"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg></span><span class="em-txt"><b>{L_SEARCH_ACTIVE_TOPICS}</b><small>What people are talking about</small></span></a></li>
+					<li><a class="em-link" href="{U_SEARCH_UNANSWERED}" role="menuitem"><span class="em-ico"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" /></svg></span><span class="em-txt"><b>{L_SEARCH_UNANSWERED}</b><small>Questions waiting for a reply</small></span></a></li>
+					<li><a class="em-link" href="{U_SEARCH}" role="menuitem"><span class="em-ico"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></svg></span><span class="em-txt"><b>{L_SEARCH}</b><small>Advanced search</small></span></a></li>
+					<li class="em-mobile-only"><a class="em-link" href="{U_FAQ}" rel="help" role="menuitem"><span class="em-ico"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" /></svg></span><span class="em-txt"><b>{L_FAQ}</b><small>{L_FAQ_EXPLAIN}</small></span></a></li>
+					<!-- EVENT navbar_header_quick_links_after -->
+				</ul>
+			</div>
+		</li>
+		<!-- ENDIF -->
+
+		<!-- IF not S_IS_BOT and (S_DISPLAY_MEMBERLIST or U_TEAM) -->
+		<li class="em-item">
+			<button type="button" class="em-trigger" aria-haspopup="true" aria-expanded="false">
+				<span>Community</span><i class="em-chev" aria-hidden="true"></i>
+			</button>
+			<div class="em-pop" role="menu">
+				<ul class="em-links">
+					<!-- IF S_DISPLAY_MEMBERLIST -->
+					<li><a class="em-link" href="{U_MEMBERLIST}" role="menuitem"><span class="em-ico"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg></span><span class="em-txt"><b>{L_MEMBERLIST}</b><small>Browse and find members</small></span></a></li>
+					<!-- ENDIF -->
+					<!-- IF U_TEAM -->
+					<li><a class="em-link" href="{U_TEAM}" role="menuitem"><span class="em-ico"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg></span><span class="em-txt"><b>{L_THE_TEAM}</b><small>Admins and moderators</small></span></a></li>
+					<!-- ENDIF -->
+				</ul>
+			</div>
+		</li>
+		<!-- ENDIF -->
+
+		<li class="em-item">
+			<a class="em-trigger em-plain" href="{U_FAQ}" rel="help" title="{L_FAQ_EXPLAIN}" role="menuitem"><span>{L_FAQ}</span></a>
+		</li>
+
+		<!-- IF U_ACP or U_MCP -->
+		<li class="em-item">
+			<button type="button" class="em-trigger" aria-haspopup="true" aria-expanded="false">
+				<span>Staff</span><i class="em-chev" aria-hidden="true"></i>
+			</button>
+			<div class="em-pop" role="menu">
+				<ul class="em-links">
+					<!-- IF U_ACP -->
+					<li><a class="em-link" href="{U_ACP}" title="{L_ACP}" role="menuitem"><span class="em-ico"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" /> <circle cx="12" cy="12" r="3" /></svg></span><span class="em-txt"><b>Administration</b><small>Board settings, styles, users</small></span></a></li>
+					<!-- ENDIF -->
+					<!-- IF U_MCP -->
+					<li><a class="em-link" href="{U_MCP}" title="{L_MCP}" role="menuitem"><span class="em-ico"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 13-8.381 8.38a1 1 0 0 1-3.001-3l8.384-8.381" /> <path d="m16 16 6-6" /> <path d="m21.5 10.5-8-8" /> <path d="m8 8 6-6" /> <path d="m8.5 7.5 8 8" /></svg></span><span class="em-txt"><b>Moderation</b><small>Reports, queue and logs</small></span></a></li>
+					<!-- ENDIF -->
+				</ul>
+			</div>
+		</li>
+		<!-- ENDIF -->
+
+		<!-- EVENT overall_header_navigation_append -->
+	</ul>
+
+	<ul class="em-right">
+	<!-- IF S_REGISTERED_USER -->
+		<!-- EVENT navbar_header_user_profile_prepend -->
+		<!-- IF S_NOTIFICATIONS_DISPLAY -->
+		<li class="dropdown-container dropdown-{S_CONTENT_FLOW_END} em-ibtn">
+			<a href="{U_VIEW_ALL_NOTIFICATIONS}" id="notification_list_button" class="dropdown-trigger" title="{L_NOTIFICATIONS}">
+				<svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0" /> <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></svg><span class="em-sr">{L_NOTIFICATIONS}</span><strong class="badge<!-- IF not NOTIFICATIONS_COUNT --> hidden<!-- ENDIF -->">{NOTIFICATIONS_COUNT}</strong>
+			</a>
+			<!-- INCLUDE notification_dropdown.html -->
+		</li>
+		<!-- ENDIF -->
+		<!-- IF S_DISPLAY_PM -->
+		<li class="em-ibtn">
+			<a href="{U_PRIVATEMSGS}" role="menuitem" title="{L_PRIVATE_MESSAGES}">
+				<svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12" /> <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11" /></svg><span class="em-sr">{L_PRIVATE_MESSAGES}</span><strong class="badge<!-- IF not PRIVATE_MESSAGE_COUNT --> hidden<!-- ENDIF -->">{PRIVATE_MESSAGE_COUNT}</strong>
+			</a>
+		</li>
+		<!-- ENDIF -->
+		<li id="username_logged_in" class="em-user">
+			<!-- EVENT navbar_header_username_prepend -->
+			<div class="header-profile dropdown-container dropdown-{S_CONTENT_FLOW_END}">
+				<a href="{U_PROFILE}" class="header-avatar dropdown-trigger"><!-- IF CURRENT_USER_AVATAR -->{CURRENT_USER_AVATAR} <!-- ENDIF --><span>{CURRENT_USERNAME_SIMPLE}</span><i class="em-chev" aria-hidden="true"></i></a>
+				<div class="dropdown">
+					<div class="pointer"><div class="pointer-inner"></div></div>
+					<ul class="dropdown-contents" role="menu">
+						<!-- IF U_RESTORE_PERMISSIONS -->
+							<li><a href="{U_RESTORE_PERMISSIONS}"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /> <path d="M21 3v5h-5" /> <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /> <path d="M8 16H3v5" /></svg><span>{L_RESTORE_PERMISSIONS}</span></a></li>
+						<!-- ENDIF -->
+						<!-- EVENT navbar_header_profile_list_before -->
+						<li><a href="{U_PROFILE}" title="{L_PROFILE}" role="menuitem"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5H3" /> <path d="M12 19H3" /> <path d="M14 3v4" /> <path d="M16 17v4" /> <path d="M21 12h-9" /> <path d="M21 19h-5" /> <path d="M21 5h-7" /> <path d="M8 10v4" /> <path d="M8 12H3" /></svg><span>{L_PROFILE}</span></a></li>
+						<!-- IF U_USER_PROFILE -->
+							<li><a href="{U_USER_PROFILE}" title="{L_READ_PROFILE}" role="menuitem"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /> <circle cx="12" cy="7" r="4" /></svg><span>{L_READ_PROFILE}</span></a></li>
+						<!-- ENDIF -->
+						<!-- EVENT navbar_header_profile_list_after -->
+						<li class="separator"></li>
+						<li><a href="{U_LOGIN_LOGOUT}" title="{L_LOGIN_LOGOUT}" accesskey="x" role="menuitem"><svg class="em-i" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 17 5-5-5-5" /> <path d="M21 12H9" /> <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /></svg><span>{L_LOGIN_LOGOUT}</span></a></li>
+					</ul>
+				</div>
+			</div>
+			<!-- EVENT navbar_header_username_append -->
+		</li>
+		<!-- EVENT navbar_header_user_profile_append -->
+	<!-- ELSE IF not S_IS_BOT -->
+		<li class="em-auth">
+			<a class="em-login" href="{U_LOGIN_LOGOUT}" title="{L_LOGIN_LOGOUT}" accesskey="x" role="menuitem"><span>{L_LOGIN_LOGOUT}</span></a>
+		</li>
+		<!-- IF S_REGISTER_ENABLED and not (S_SHOW_COPPA or S_REGISTRATION) -->
+		<li class="em-auth">
+			<a class="em-register" href="{U_REGISTER}" role="menuitem"><span>{L_REGISTER}</span></a>
+		</li>
+		<!-- ENDIF -->
+		<!-- EVENT navbar_header_logged_out_content -->
+	<!-- ENDIF -->
+	</ul>
+
+	</nav>
+	</div>
+</div>
