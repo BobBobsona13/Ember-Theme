@@ -1,0 +1,15 @@
+{#
+	Letter avatar for members without an avatar image. Pass em_name.
+	phpBB hands usernames over HTML-escaped ("&amp;Bob"), so entities are decoded
+	before taking the first letter and the letter is escaped again on output.
+	data-hue (0-5) picks one of Ember's warm tones from the first two characters
+	and the length, so names of the same length don't all share one colour.
+#}
+{% set em_letter_name = em_name|default('')|striptags|replace({'&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#039;': "'", '&#39;': "'"})|trim %}
+{% if em_letter_name == '' %}{% set em_letter_name = '?' %}{% endif %}
+{% set em_chars = 'abcdefghijklmnopqrstuvwxyz0123456789' %}
+{% set em_c1 = em_letter_name|slice(0, 1)|lower %}
+{% set em_c2 = em_letter_name|slice(1, 1)|lower %}
+{% set em_i1 = em_chars|split(em_c1)|first|length %}
+{% set em_i2 = em_c2 != '' ? em_chars|split(em_c2)|first|length : 0 %}
+<span class="em-letter" data-hue="{{ (em_i1 + em_i2 * 3 + em_letter_name|length) % 6 }}" aria-hidden="true">{{ em_letter_name|slice(0, 1)|upper|e }}</span>

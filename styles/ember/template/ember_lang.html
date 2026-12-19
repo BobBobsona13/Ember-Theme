@@ -1,0 +1,78 @@
+{#
+	Ember's own interface labels, for the header menu.
+	phpBB's language packs don't have these, so they live here.
+	Use: {% import 'ember_lang.html' as em %} then {{ em.t('KEY', S_USER_LANG) }}
+	Add a language: copy the 'en' block, rename it to the language's first two
+	letters (as in S_USER_LANG) and translate. Missing keys fall back to English.
+#}
+{% macro t(key, lang) -%}
+{%- set strings = {
+	'en': {
+		'MAIN_NAV': 'Main navigation', 'COMMUNITY': 'Community', 'STAFF': 'Staff',
+		'NEW_DESC': 'Everything since your last visit', 'UNREAD_DESC': 'Topics you have not read yet',
+		'SELF_DESC': 'Everything you have written', 'ACTIVE_DESC': 'What people are talking about',
+		'UNANSWERED_DESC': 'Questions waiting for a reply', 'MEMBERS_DESC': 'Browse and find members',
+		'TEAM_DESC': 'Admins and moderators', 'ADMIN': 'Administration', 'ADMIN_DESC': 'Board settings, styles, users',
+		'MOD': 'Moderation', 'MOD_DESC': 'Reports, queue and logs',
+	},
+	'de': {
+		'MAIN_NAV': 'Hauptnavigation', 'COMMUNITY': 'Community', 'STAFF': 'Team',
+		'NEW_DESC': 'Alles seit deinem letzten Besuch', 'UNREAD_DESC': 'Themen, die du noch nicht gelesen hast',
+		'SELF_DESC': 'Alles, was du geschrieben hast', 'ACTIVE_DESC': 'Worüber gerade gesprochen wird',
+		'UNANSWERED_DESC': 'Fragen, die auf eine Antwort warten', 'MEMBERS_DESC': 'Mitglieder durchsuchen und finden',
+		'TEAM_DESC': 'Administratoren und Moderatoren', 'ADMIN': 'Administration', 'ADMIN_DESC': 'Boardeinstellungen, Styles, Benutzer',
+		'MOD': 'Moderation', 'MOD_DESC': 'Meldungen, Warteschlange und Protokolle',
+	},
+	'fr': {
+		'MAIN_NAV': 'Navigation principale', 'COMMUNITY': 'Communauté', 'STAFF': 'Équipe',
+		'NEW_DESC': 'Tout depuis votre dernière visite', 'UNREAD_DESC': 'Les sujets que vous n’avez pas encore lus',
+		'SELF_DESC': 'Tout ce que vous avez écrit', 'ACTIVE_DESC': 'Ce dont on parle en ce moment',
+		'UNANSWERED_DESC': 'Les questions qui attendent une réponse', 'MEMBERS_DESC': 'Parcourir et trouver des membres',
+		'TEAM_DESC': 'Administrateurs et modérateurs', 'ADMIN': 'Administration', 'ADMIN_DESC': 'Réglages du forum, styles, utilisateurs',
+		'MOD': 'Modération', 'MOD_DESC': 'Signalements, file d’attente et journaux',
+	},
+	'es': {
+		'MAIN_NAV': 'Navegación principal', 'COMMUNITY': 'Comunidad', 'STAFF': 'Equipo',
+		'NEW_DESC': 'Todo desde tu última visita', 'UNREAD_DESC': 'Temas que aún no has leído',
+		'SELF_DESC': 'Todo lo que has escrito', 'ACTIVE_DESC': 'De qué se está hablando',
+		'UNANSWERED_DESC': 'Preguntas que esperan respuesta', 'MEMBERS_DESC': 'Explorar y buscar miembros',
+		'TEAM_DESC': 'Administradores y moderadores', 'ADMIN': 'Administración', 'ADMIN_DESC': 'Ajustes del foro, estilos, usuarios',
+		'MOD': 'Moderación', 'MOD_DESC': 'Reportes, cola y registros',
+	},
+	'it': {
+		'MAIN_NAV': 'Navigazione principale', 'COMMUNITY': 'Community', 'STAFF': 'Staff',
+		'NEW_DESC': 'Tutto dalla tua ultima visita', 'UNREAD_DESC': 'Argomenti che non hai ancora letto',
+		'SELF_DESC': 'Tutto ciò che hai scritto', 'ACTIVE_DESC': 'Di cosa si parla adesso',
+		'UNANSWERED_DESC': 'Domande in attesa di risposta', 'MEMBERS_DESC': 'Sfoglia e trova utenti',
+		'TEAM_DESC': 'Amministratori e moderatori', 'ADMIN': 'Amministrazione', 'ADMIN_DESC': 'Impostazioni forum, stili, utenti',
+		'MOD': 'Moderazione', 'MOD_DESC': 'Segnalazioni, coda e log',
+	},
+	'nl': {
+		'MAIN_NAV': 'Hoofdnavigatie', 'COMMUNITY': 'Community', 'STAFF': 'Team',
+		'NEW_DESC': 'Alles sinds je laatste bezoek', 'UNREAD_DESC': 'Onderwerpen die je nog niet hebt gelezen',
+		'SELF_DESC': 'Alles wat je hebt geschreven', 'ACTIVE_DESC': 'Waar mensen het over hebben',
+		'UNANSWERED_DESC': 'Vragen die op een antwoord wachten', 'MEMBERS_DESC': 'Leden bekijken en zoeken',
+		'TEAM_DESC': 'Beheerders en moderators', 'ADMIN': 'Beheer', 'ADMIN_DESC': 'Foruminstellingen, stijlen, gebruikers',
+		'MOD': 'Moderatie', 'MOD_DESC': 'Meldingen, wachtrij en logboeken',
+	},
+	'pt': {
+		'MAIN_NAV': 'Navegação principal', 'COMMUNITY': 'Comunidade', 'STAFF': 'Equipa',
+		'NEW_DESC': 'Tudo desde a sua última visita', 'UNREAD_DESC': 'Tópicos que ainda não leu',
+		'SELF_DESC': 'Tudo o que escreveu', 'ACTIVE_DESC': 'Aquilo de que se está a falar',
+		'UNANSWERED_DESC': 'Perguntas à espera de resposta', 'MEMBERS_DESC': 'Ver e procurar membros',
+		'TEAM_DESC': 'Administradores e moderadores', 'ADMIN': 'Administração', 'ADMIN_DESC': 'Definições do fórum, estilos, utilizadores',
+		'MOD': 'Moderação', 'MOD_DESC': 'Denúncias, fila e registos',
+	},
+	'pl': {
+		'MAIN_NAV': 'Nawigacja główna', 'COMMUNITY': 'Społeczność', 'STAFF': 'Ekipa',
+		'NEW_DESC': 'Wszystko od Twojej ostatniej wizyty', 'UNREAD_DESC': 'Tematy, których jeszcze nie czytałeś',
+		'SELF_DESC': 'Wszystko, co napisałeś', 'ACTIVE_DESC': 'O czym się teraz rozmawia',
+		'UNANSWERED_DESC': 'Pytania czekające na odpowiedź', 'MEMBERS_DESC': 'Przeglądaj i znajdź użytkowników',
+		'TEAM_DESC': 'Administratorzy i moderatorzy', 'ADMIN': 'Administracja', 'ADMIN_DESC': 'Ustawienia forum, style, użytkownicy',
+		'MOD': 'Moderacja', 'MOD_DESC': 'Zgłoszenia, kolejka i dzienniki',
+	},
+} -%}
+{%- set code = lang|default('en')|lower|slice(0, 2) -%}
+{%- set table = strings[code] is defined ? strings[code] : strings['en'] -%}
+{{- table[key] is defined ? table[key] : strings['en'][key] -}}
+{%- endmacro %}

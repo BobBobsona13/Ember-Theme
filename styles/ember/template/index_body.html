@@ -3,7 +3,7 @@
 <section class="em-hero" id="em-hero">
 	<canvas id="em-canvas" aria-hidden="true" data-tubes="{T_THEME_PATH}/js/tubes1.min.js?v={T_ASSETS_VERSION}"></canvas>
 	<a class="em-pill" href="<!-- IF U_SEARCH_NEW -->{U_SEARCH_NEW}<!-- ELSE -->{U_SEARCH_ACTIVE_TOPICS}<!-- ENDIF -->">
-		<b>{L_STATISTICS}</b><span>{TOTAL_POSTS}</span><i class="icon fa-chevron-right" aria-hidden="true"></i>
+		<b><!-- IF U_SEARCH_NEW -->{L_SEARCH_NEW}<!-- ELSE -->{L_SEARCH_ACTIVE_TOPICS}<!-- ENDIF --></b><span>{TOTAL_POSTS}</span><i class="icon fa-chevron-right" aria-hidden="true"></i>
 	</a>
 	<h2>{SITENAME}</h2>
 	<!-- IF SITE_DESCRIPTION --><p>{SITE_DESCRIPTION}</p><!-- ENDIF -->
@@ -17,7 +17,7 @@
 		<!-- ENDIF -->
 	</div>
 </section>
-<div class="em-tabs" id="em-tabs" role="tablist" data-all="{L_FORUMS}" hidden></div>
+<div class="em-tabs" id="em-tabs" role="group" aria-label="{L_FORUMS}" data-all="{L_FORUMS}" hidden></div>
 
 <p class="{S_CONTENT_FLOW_END} responsive-center time<!-- IF S_USER_LOGGED_IN --> rightside<!-- ENDIF -->"><!-- IF S_USER_LOGGED_IN -->{LAST_VISIT_DATE}<!-- ELSE -->{CURRENT_TIME}<!-- ENDIF --></p>
 <!-- IF S_USER_LOGGED_IN --><p class="responsive-center time">{CURRENT_TIME}</p><!-- ENDIF -->
