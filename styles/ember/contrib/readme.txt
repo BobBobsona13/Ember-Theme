@@ -1,8 +1,23 @@
-Ember - third-party notices
-===========================
+Ember 1.5.b2
+By Beyondchat Team. License: GPL-2.0 (license.txt).
 
-Ember is made by Beyondchat Team and released under the GNU GPL v2 (LICENSE.txt).
-It ships or adapts the following open-source work, each under its own licence.
+A dark phpBB 3.3 style with a red accent. Needs no other style.
+
+Install
+-------
+1. Upload the "ember" folder to your forum's styles/ folder.
+2. ACP > Customise > Install Styles: install Ember.
+3. ACP > General > Board settings: set Default style and Guest style to Ember.
+
+Changes in 1.5.b2
+-----------------
+- Repackaged for phpBB.com. Unused files removed.
+
+Wording is in template/ember_lang.html.
+
+Third-party work
+----------------
+Ember ships or adapts the following open-source work.
 
 Geist font (theme/fonts/geist-*.woff2)
   Copyright 2026 The Geist Project Authors (https://github.com/vercel/geist-font)
@@ -59,3 +74,5 @@ ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
 WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+Templates and base CSS are built on phpBB's prosilver, copyright (c) phpBB Limited, GPL-2.0.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.b2
+
+- The zip now holds the `ember` folder itself. Upload it to your forum's `styles/` folder.
+- Unused files removed.
+
 ## 1.5.b1
 
 Built and tested on phpBB 3.3.20 (older 3.3 boards keep working).

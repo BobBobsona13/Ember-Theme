@@ -41,7 +41,7 @@ jobs:
           git checkout -q "refs/tags/$tag"
           version="${tag#v}"
           zip_file="ember-phpbb-style-$version.zip"
-          zip -qr "$zip_file" styles
+          (cd styles && zip -qr "../$zip_file" ember)
           # release notes: this version's section of the changelog
           awk -v h="## $version" '{ sub(/\r$/, "") } $0 == h { on = 1; next } /^## / { on = 0 } on' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
           gh release create "$tag" "$zip_file" --verify-tag --title "Ember $version" --notes-file "$RUNNER_TEMP/notes.md"
