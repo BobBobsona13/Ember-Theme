@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.b3
+
+- Browsers load the new CSS after an update.
+
 ## 1.5.b2
 
 - The zip now holds the `ember` folder itself. Upload it to your forum's `styles/` folder.

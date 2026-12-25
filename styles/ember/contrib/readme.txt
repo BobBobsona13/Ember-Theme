@@ -1,4 +1,4 @@
-Ember 1.5.b2
+Ember 1.5.b3
 By Beyondchat Team. License: GPL-2.0 (license.txt).
 
 A dark phpBB 3.3 style with a red accent. Needs no other style.
@@ -9,9 +9,9 @@ Install
 2. ACP > Customise > Install Styles: install Ember.
 3. ACP > General > Board settings: set Default style and Guest style to Ember.
 
-Changes in 1.5.b2
+Changes in 1.5.b3
 -----------------
-- Repackaged for phpBB.com. Unused files removed.
+- Browsers load the new CSS after an update.
 
 Wording is in template/ember_lang.html.
 
